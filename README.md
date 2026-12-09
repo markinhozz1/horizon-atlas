@@ -1,6 +1,6 @@
 # Horizon Atlas
 
-Mod de mapa interativo no jogo, minimapa com radar de mobs, waypoints e bridge WebMap escrito em **Rust (WASM)** para o **Horizon**.
+Mod de mapa interativo no jogo, minimapa com radar de mobs, waypoints e bridge WebMap escrito em **Rust (WASM)** para o **Horizon**, desenvolvido com base no **JourneyMap** / **JourneyMap WebMap**.
 
 > [!IMPORTANT]
 > **Compatibilidade obrigatória — Versão específica do Horizon**
@@ -60,6 +60,12 @@ Os artefatos compilados são gerados em `dist/`:
 ```powershell
 cargo test --workspace
 ```
+
+---
+
+## Créditos e Inspiração
+
+Este projeto foi desenvolvido com base no **JourneyMap** e **JourneyMap WebMap**, reimplementado em Rust para rodar como mod WASM no Horizon. Todos os direitos do mod original pertencem aos autores do JourneyMap.
 
 ---
 
