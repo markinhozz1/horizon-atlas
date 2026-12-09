@@ -1,0 +1,15 @@
+[package]
+name = "journeymap-webmap-server"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+description = "HTTP server, embedded original WebMap frontend assets, and live Horizon mod-data watcher"
+
+[dependencies]
+journeymap-webmap-core = { path = "../journeymap-webmap-core" }
+serde.workspace = true
+serde_json.workspace = true
+tiny_http.workspace = true
+include_dir.workspace = true
+uuid.workspace = true

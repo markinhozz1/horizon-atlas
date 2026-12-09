@@ -1,0 +1,18 @@
+[package]
+name = "journeymap-webmap-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+description = "Pure Rust JourneyMap WebMap models, tile coordinate math, RGBA tile/icon renderers, and state sync"
+
+[features]
+default = ["render"]
+render = ["dep:png"]
+
+[dependencies]
+serde.workspace = true
+png = { workspace = true, optional = true }
+
+[dev-dependencies]
+serde_json.workspace = true

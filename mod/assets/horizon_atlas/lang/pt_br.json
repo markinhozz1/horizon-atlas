@@ -1,0 +1,9 @@
+{
+  "horizon_atlas.status.header": "Horizon Atlas v1.0.13 (Horizon WASM)",
+  "horizon_atlas.wp.added": "Waypoint criado",
+  "horizon_atlas.wp.removed": "Waypoint removido",
+  "key.categories.horizon_atlas": "Horizon Atlas",
+  "key.horizon_atlas.fullscreen_map": "Abrir Mapa em Tela Cheia",
+  "key.horizon_atlas.minimap_toggle": "Alternar Minimapa",
+  "key.horizon_atlas.new_waypoint": "Novo Waypoint"
+}

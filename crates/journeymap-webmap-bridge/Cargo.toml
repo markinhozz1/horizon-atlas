@@ -1,0 +1,11 @@
+[package]
+name = "journeymap-webmap-bridge"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+description = "Companion HTTP bridge & preview server for JourneyMap WebMap on Horizon"
+
+[dependencies]
+journeymap-webmap-core = { path = "../journeymap-webmap-core" }
+journeymap-webmap-server = { path = "../journeymap-webmap-server" }
