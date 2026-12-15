@@ -6,7 +6,7 @@ param(
 $ErrorActionPreference = "Stop"
 
 if ([string]::IsNullOrWhiteSpace($HorizonSrc)) {
-    throw "Set -HorizonSrc or `$env:HORIZON_SRC pointing to a Horizon checkout at commit f1bb66f353cf67f2aa4665293fc75c8d91186fc7."
+    throw "Set -HorizonSrc or `$env:HORIZON_SRC pointing to a Horizon checkout at commit 7ec3f5b46c2cd06bff377e8080bffef3e7edff19."
 }
 
 $CargoBin = Join-Path $env:USERPROFILE ".cargo\bin"
@@ -17,7 +17,7 @@ $Root = Split-Path -Parent $PSScriptRoot
 $DistDir = Join-Path $Root "dist"
 $ModDir = Join-Path $Root "mod"
 $CoreDirFwd = (Join-Path $Root "crates\journeymap-webmap-core").Replace("\", "/")
-$ExpectedCommit = "f1bb66f353cf67f2aa4665293fc75c8d91186fc7"
+$ExpectedCommit = "7ec3f5b46c2cd06bff377e8080bffef3e7edff19"
 $Stage = Join-Path $HorizonSrc "mods\horizon-atlas"
 
 if (-not (Test-Path (Join-Path $HorizonSrc "crates\horizon-mod-api\Cargo.toml"))) {

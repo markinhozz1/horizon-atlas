@@ -1,12 +1,12 @@
 id = "horizon_atlas"
 name = "Horizon Atlas"
 version = "1.0.13"
-description = "Mapa interativo no jogo, minimapa com icones de mobs, waypoints e bridge web para Horizon Nightly 2026-11-22 (f1bb66f) / Minecraft 26.3."
+description = "Mapa interativo no jogo, minimapa com icones de mobs, waypoints e bridge web para Horizon Nightly 2026-12-13 (7ec3f5b) / Minecraft 26.3."
 authors = ["Horizon Atlas Contributors"]
 api = "0.2"
 side = "both"
 capabilities = ["registries"]
 
 [wasm]
-sha512 = "dcfad6ede2a5398c77dadb4e0993332376e1326b96dd3b9ebc176deeb5c85b44505d6d542e40f5b0fdf0193941b955b4a16acd6642f5fb582a6209f2ad3d46ee"
+sha512 = "a255ed1c01789798c85aeb9422b2ab99c59b554ee488b769fbd6e025fba1a1c1123442b3684e2d5209f3e0536a6ab19ce9b0fdaa7ff18f6e6a044b7351589e35"
 toolchain = "1.99.1 58cf8f9c35b355199727627d07ae34a4e2846d67"
